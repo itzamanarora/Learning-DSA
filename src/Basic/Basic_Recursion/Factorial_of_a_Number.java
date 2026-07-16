@@ -14,7 +14,7 @@ public class Factorial_of_a_Number {
 
     public static int findFactorial(int num) {
         if (num == 0)
-            return 0;
+            return 1;
 
         return num * findFactorial(num - 1);
     }
